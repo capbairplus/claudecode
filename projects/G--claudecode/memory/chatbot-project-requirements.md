@@ -16,4 +16,16 @@ D:\MyProject\util\ChatBot,2026-12-01 向使用者確認:
 
 坑:.161 的 Ollama 載不起 llama3.2-vision(unknown model architecture 'mllama'),看圖用 deepseek-v4 實測可行;預設模型 gemma4-12b 沒有 vision。
 
-分支 session「虛擬伴侶」「主題達人」另在討論角色方向(含 Claude 等付費 API),尚未定案、未併入計畫。
+## 2026-12-01 虛擬伴侶方向(由分支 session「虛擬伴侶」轉達使用者已確認;只更新計畫,**未同意動工**)
+
+角色卡(相容 SillyTavern V2)+長期記憶+情緒+文字版每日行程;付費 API 接 OpenAI、DeepSeek;第一角色周以諾。成人向:只走本機 Ollama、只在自家 PWA,預設關閉、管理員逐帳號開,成人資料分開標記,角色限虛構成年人。照片庫、生圖、主動訊息延後。
+
+順序(我建議):Telegram 實測併回 → 角色卡+DeepSeek → 記憶 → 情緒與行程 → 成人模式 → LINE → MyMessenger → 加殼。成人/本機標記欄位在角色卡階段就要進資料庫。
+
+**成人模式開工前必須向使用者本人確認:**
+1. 周以諾的年齡(舊紀錄寫 18 歲、年輕台灣女性,見 [[drifter-lora-project]])與性別、職業、個性、關係
+2. 外貌來源:G:\Codex\漂流者\LORA訓練_交接概要.md 第 15 行記載素材混了「AI 生成圖與實拍型錄照」。若涉及真人,不能把這個外貌/LoRA 用在成人內容
+
+另一分支「主題達人」(知識庫諮詢角色)未併入計畫。
+
+**分工(2026-12-01,使用者指示,由虛擬伴侶 session 轉達):** 虛擬伴侶(角色卡、DeepSeek、成人/只給本機標記、記憶、情緒、生活素材)由「虛擬伴侶」session 在 worktree 分支 companion(自 phase3 分出)專責;通用功能(Telegram 併回、LINE、MyMessenger、加殼)由原 Chatbot session 負責。companion 的遷移從 v4 起;通用端要加遷移前先通知對方(Db.cs 依陣列順序定版本)。
