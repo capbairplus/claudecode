@@ -74,3 +74,4 @@
 - [F:\book 電子書整理](ebook-library-organize.md) — 程式在 D:\MyProject\eBook;2026-12-01 盤點完、討論中、未動檔;使用者要求先討論再動手
 - [周以諾角色卡 v1](chatbot-character-zhou-yinuo.md) — ChatBot 虛擬伴侶第一角色,27 歲虛構成年;已核可、未動工
 - [Steam 以賺錢為主](steam-goal-revenue.md) — 上架目標已定,排序看營收與成本
+- [.161 的 Blender 5.1](blender-161-path.md) — 路徑、無頭用法、共用機器注意事項

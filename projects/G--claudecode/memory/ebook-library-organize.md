@@ -14,4 +14,5 @@ metadata:
 同日晚:00inbox 的書已全部依書名分類到 `00inbox\temp\<分類>`(中英日同一套目錄),雜誌獨立在 `00inbox\magazine\<刊名>`;清單 `reports\中文書分類清單.xlsx`、`英日文與雜誌分類清單.xlsx`,紀錄 `reports\inbox_log_*.csv`。待使用者抽查後併回正式分類。
 
 2026-12-02:temp 與 00inbox\magazine 的 PDF 已併入正式分類;magazine 依刊名重整(門檻 20 本,不足的進 `magazine\00others`,成人全在 `magazine\erotic`,非雜誌 `00misc`)。索引 `F:\book\00index`(update.bat),整理入口 `D:\MyProject\eBook\booktool\book.py`,說明在 README.md。夜間轉檔收尾紀錄 `reports\after_convert.log`。未決:全庫其餘非 PDF 轉檔(collection 外約 1,900 本)、00inbox\temp 的非 PDF 檔歸位。
+2026-12-02 夜:另比對網路書庫 `\\192.168.3.26\book`;經使用者確認後刪除與 F: 內容相同的 8,184 檔(64.1 GB),再刪其內部重複 7,984 檔(75.4 GB),Calibre 資料夾不動;清單與紀錄在 `D:\MyProject\eBook\reports\share26\`(程式 `booktool\share_*.py`)。`magazine\00others` 已依刊名(3 本以上)建子夾。全庫轉檔分 A/B/C 三組跑(`booktool\run_group.ps1`,紀錄 `reports\convert_group_*.log`),三組都結束後要跑 `build_index.py` 更新索引。
 教訓:Ghostscript 合併大量中文索引 PDF 會卡住,改用 calibre-debug 的 podofo。
