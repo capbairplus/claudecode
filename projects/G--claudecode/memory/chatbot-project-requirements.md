@@ -12,7 +12,7 @@ D:\MyProject\util\ChatBot,2026-12-01 向使用者確認:
 - 另接通訊軟體:自家 MyMessenger(D:\MyProject\util\MyMessenger)、LINE、Telegram
 - 模型:內網 Ollama(.161,預設)+ OpenAI(使用者手動切換才送外部)
 
-第一階段 main@0c7ce99;第二階段(附件看圖、管理後台、用量限制)main@7953bb4(2026-12-01 已併回)。第三階段 Telegram(長輪詢+綁定碼)在分支 phase3,待併回;尚未用真 token 實測。尚未部署,OpenAI 未用真金鑰測過。後續:LINE → MyMessenger → 加殼。
+第一階段 main@0c7ce99;第二階段(附件看圖、管理後台、用量限制)main@7953bb4(2026-12-01 已併回)。第三階段 Telegram(長輪詢+綁定碼)已於 2026-12-05 併回 main@d11ef6c;companion 分支尚未併回、落後 main 兩個提交(24e5c08、d11ef6c);2026-12-05 已用真 token 實測:連線與綁定成功(修過 token 冒號造成的網址 bug,24e5c08);同日依使用者要求內網模型預設不思考(Ollama:Think=false,d11ef6c;gemma4-12b 思考時 30-36s、不思考約 5s,當時 .161 正在跑 LoRA 訓練)。傳檔、看圖、/new、/unbind 尚未實測。服務目前只靠 session 的 preview server 跑。尚未部署,OpenAI 未用真金鑰測過。後續:LINE → MyMessenger → 加殼。
 
 坑:.161 的 Ollama 載不起 llama3.2-vision(unknown model architecture 'mllama'),看圖用 deepseek-v4 實測可行;預設模型 gemma4-12b 沒有 vision。
 
