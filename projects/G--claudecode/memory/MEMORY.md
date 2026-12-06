@@ -75,3 +75,4 @@
 - [周以諾角色卡 v1](chatbot-character-zhou-yinuo.md) — ChatBot 虛擬伴侶第一角色,27 歲虛構成年;已核可、未動工
 - [Steam 以賺錢為主](steam-goal-revenue.md) — 上架目標已定,排序看營收與成本
 - [.161 的 Blender 5.1](blender-161-path.md) — 路徑、無頭用法、共用機器注意事項
+- [Material 去重同步](material-dedup-sync.md) — NAS 刪除進 #recycle;第一批已刪,同步範圍待決定
