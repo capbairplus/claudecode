@@ -76,3 +76,5 @@
 - [Steam 以賺錢為主](steam-goal-revenue.md) — 上架目標已定,排序看營收與成本
 - [.161 的 Blender 5.1](blender-161-path.md) — 路徑、無頭用法、共用機器注意事項
 - [Material 去重同步](material-dedup-sync.md) — NAS 刪除進 #recycle;第一批已刪,同步範圍待決定
+- [Tela 161 輸出位置](tela-161-output-dir.md) — Tela 跑在 161,成品最終存本機 31 的 D:\MyProject\tela\output
+- [TelaCard 網頁卡](telacard-project.md) — /telacard/ 8910 FastAPI,沿用 comfyuicard 登入(Admin),Apache 設定已加但待提權重載;尚未實測真生成
