@@ -78,3 +78,8 @@
 - [Material 去重同步](material-dedup-sync.md) — NAS 刪除進 #recycle;第一批已刪,同步範圍待決定
 - [Tela 161 輸出位置](tela-161-output-dir.md) — Tela 跑在 161,成品最終存本機 31 的 D:\MyProject\tela\output
 - [TelaCard 網頁卡](telacard-project.md) — /telacard/ 8910 FastAPI,沿用 comfyuicard 登入(Admin),Apache 設定已加但待提權重載;尚未實測真生成
+- [故事影片製作程序](story-video-production-process.md) — 劇本→設定→分鏡→重生首幀→試拍→量產;漫畫幀不當首幀,禁整夜拼盤
+- [AI 短片要以鏡頭為單位](feedback-ai-film-shot-based.md) — 道士下山被評「不能看」:15 秒單次塞多個鏡頭會失敗
+- [真人片選角規則](film-casting-east-asian-attractive.md) — 全東亞面孔、角色都要好看;不放西方人,「醜」改用氣質表現
+- [創作不加多餘立場聲明](feedback-no-unsolicited-stance-caveats.md) — 道士下山抗倭：別主動加「不醜化」之類的平衡聲明，藝術有立場、由使用者決定
+- [生成後先跑 QC checklist](qc-checklist-before-delivery.md) — 圖/影片生成後逐張對 checklist 檢查、不合格重生才交付;checklist 邊做邊補
