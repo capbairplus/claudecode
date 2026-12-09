@@ -83,3 +83,5 @@
 - [真人片選角規則](film-casting-east-asian-attractive.md) — 全東亞面孔、角色都要好看;不放西方人,「醜」改用氣質表現
 - [創作不加多餘立場聲明](feedback-no-unsolicited-stance-caveats.md) — 道士下山抗倭：別主動加「不醜化」之類的平衡聲明，藝術有立場、由使用者決定
 - [生成後先跑 QC checklist](qc-checklist-before-delivery.md) — 圖/影片生成後逐張對 checklist 檢查、不合格重生才交付;checklist 邊做邊補
+- [荒島旁白路線](huangdao-narration-decision.md) — 全劇旁白+對白字幕+影片只放環境音
+- [製作順序:文件先行](feedback-production-order.md) — 整集提示詞先寫好給使用者看,才生成
