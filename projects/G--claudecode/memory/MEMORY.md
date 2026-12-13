@@ -86,3 +86,4 @@
 - [荒島旁白路線](huangdao-narration-decision.md) — 全劇旁白+對白字幕+影片只放環境音
 - [製作順序:文件先行](feedback-production-order.md) — 整集提示詞先寫好給使用者看,才生成
 - [schtasks once re-fires at 23:59](schtasks-once-refires-2359.md) — on .161, delete a /sc once task right after /run; otherwise the job starts again at 23:59
+- [阿美族插圖膚色](amis-illustration-skin-tone.md) — 淺小麥色、不畫紅暈、粗線淡彩
