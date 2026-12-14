@@ -1,0 +1,5 @@
+- [漫畫版輸出目錄與畫風](comic-output-and-style.md) — 生成物放 comic/,畫風依鄭問風指南
+- [王玄策：貼近史實又要好看](wangxuance-history-and-appeal.md) — 空白處可加亮點；小考據自行修
+- [王玄策：變動要全面同步](wangxuance-sync-all-docs.md) — 改內容就連分鏡/資產表/提示詞/大綱一起改
+- [漫畫參考圖 Drive 目錄](comic-drive-folders.md) — Drive 子目錄與 Gemini 每批 10 張
+- [參考圖提示詞規則](comic-reference-prompts.md) — 參考取自 assets/real;透明 PNG,去背交給 Gemini
