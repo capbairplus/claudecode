@@ -87,3 +87,5 @@
 - [製作順序:文件先行](feedback-production-order.md) — 整集提示詞先寫好給使用者看,才生成
 - [schtasks once re-fires at 23:59](schtasks-once-refires-2359.md) — on .161, delete a /sc once task right after /run; otherwise the job starts again at 23:59
 - [阿美族插圖膚色](amis-illustration-skin-tone.md) — 淺小麥色、不畫紅暈、粗線淡彩
+- [認可的插圖風格範例](amis-approved-style-samples.md) — v6style\認可風格\，出圖以此為準
+- [Gemini 生圖先備資料夾](gemini-staging-folder-per-image.md) — 每張要生的圖都先放好參考圖+提示詞檔並給路徑,別只貼文字
