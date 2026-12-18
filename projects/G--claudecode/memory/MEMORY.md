@@ -89,3 +89,6 @@
 - [阿美族插圖膚色](amis-illustration-skin-tone.md) — 淺小麥色、不畫紅暈、粗線淡彩
 - [認可的插圖風格範例](amis-approved-style-samples.md) — v6style\認可風格\，出圖以此為準
 - [Gemini 生圖先備資料夾](gemini-staging-folder-per-image.md) — 每張要生的圖都先放好參考圖+提示詞檔並給路徑,別只貼文字
+- [配角要東亞臉](ebook-ring-key-east-asian-extras.md) — 《戒指裡的鑰匙》生圖:警察、獄警、路人也要寫明東亞臉,驗圖查衣著
+- [場景參考幀](ebook-ring-key-scene-reference-frame.md) — 《戒指裡的鑰匙》同場景多格必須附場景參考幀,否則每格畫成不同的廳
+- [驗圖要對表情和動作](ebook-ring-key-check-expression.md) — 《戒指裡的鑰匙》逐格對分鏡節拍,Gemini 情緒常畫太淡;被問「為何不自檢」

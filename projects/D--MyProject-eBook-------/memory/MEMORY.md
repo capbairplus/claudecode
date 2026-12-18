@@ -1,0 +1,2 @@
+- [牢房配置定案](cell-layout.md) — 走廊與管道夾層平行、窗在北、洞在床那面牆
+- [子 session 開工方式](episode-subsession-setup.md) — 批次子 session、目錄連結、內建瀏覽器開 Gemini
