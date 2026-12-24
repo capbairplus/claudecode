@@ -92,3 +92,6 @@
 - [配角要東亞臉](ebook-ring-key-east-asian-extras.md) — 《戒指裡的鑰匙》生圖:警察、獄警、路人也要寫明東亞臉,驗圖查衣著
 - [場景參考幀](ebook-ring-key-scene-reference-frame.md) — 《戒指裡的鑰匙》同場景多格必須附場景參考幀,否則每格畫成不同的廳
 - [驗圖要對表情和動作](ebook-ring-key-check-expression.md) — 《戒指裡的鑰匙》逐格對分鏡節拍,Gemini 情緒常畫太淡;被問「為何不自檢」
+- [161 ComfyUI 睡眠後卡死](comfy-161-hang-after-sleep.md) — 喚醒後第一張 CUDA error、pending 不動,要重啟
+- [ComfyUICard 實際部署位置與 VibeVoice 實測](workflowui-deployed-path-and-vibevoice.md) — 服務跑 C:\Services\WorkflowUI;複製部署檔換埠即可免正式站登入做端對端測試;12/24 兩模型通過
+- [Antigravity 資料在 D 槽](antigravity-data-on-d.md) — 實體在 D:\.antigravity,C 槽 .gemini/.agents/Roaming 是 Junction;拒絕存取多半是遺留 sidecar 佔住

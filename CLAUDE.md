@@ -60,3 +60,13 @@
 4. 混合輸入中的正常英文、數字、標點、程式碼、路徑及命令依語境保留,不強行轉換成中文。
 5. 後續每次倉頡碼對話都沿用「先還原中文,再正常回應」的格式,不需要使用者反覆提醒。
 6. 回覆保持簡短,不逐字解釋字根。單純解碼與日常對話直接理解,避免僅為解碼而額外查字典、搜尋、讀檔或啟動工具;涉及實際工作的請求仍依既有工作流程處理。
+
+## 檔案編碼：含中文的檔案怎麼存（2026-12-24）
+
+- 含中文（包括註解）的 PowerShell 腳本（`.ps1`、`.psm1`、`.psd1`）一律存成 **UTF-8 with BOM**。本機的 `powershell` 是 5.1，沒有 BOM 就會用 cp950 讀，中文變亂碼並吃掉旁邊的引號和換行，出現「字串遺漏結尾字元」「缺少 `}`」這類解析錯誤。
+- 要用 Excel 直接點開的中文 `.csv`，也存成 UTF-8 with BOM。
+- 其他文字檔存成 UTF-8，**不要加 BOM**：`.json`、`.sh`、`.py`、`.js`、`.html`、`.md`、`.toml`、`.yaml` 等。
+- `.bat`、`.cmd` 不可加 BOM，內容優先只用英文。必須有中文時存成 cp950，或存成 UTF-8 無 BOM 並在開頭加 `chcp 65001 >nul`。
+- 修改既有檔案時保留原本的編碼；唯一例外是含中文卻沒有 BOM 的 PowerShell 腳本，要順手補上 BOM。
+- 寫檔工具多半預設不加 BOM，編輯時也可能把 BOM 拿掉。每次寫完或改完含中文的 `.ps1`，都要確認檔頭是 `EF BB BF`，並用 PowerShell 5.1 的 `[System.Management.Automation.Language.Parser]::ParseFile()` 檢查語法，0 個錯誤才算完成。
+- 加 BOM 的寫法：PowerShell 5.1 用 `-Encoding UTF8`，PowerShell 7 用 `-Encoding utf8BOM`，Python 用 `encoding="utf-8-sig"`。

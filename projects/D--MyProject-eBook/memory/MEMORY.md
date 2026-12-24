@@ -1,3 +1,8 @@
 - [王玄策小說：改編優先於史實](wangxuance-fiction-over-history.md) — 不照史實處不改，可提改編建議
 - [戒指裡的鑰匙專案](jiezhi-project.md) — 工作目錄與定案（韓漫、一格一圖、漫畫書版面）
 - [紅土之上場景範圍](hongtu-scene-scope.md) — 地球、月球、太空站、太空船、火星＋大型基建
+- [《無腦之人》政治小說](wunao-novel-project.md) — 檔案位置與定案（都會人物、認得出的代稱、情節全虛構）
+- [《別讓 AI 亂講》RAG 書](rag-book-project.md) — 初稿完成、要出版；案例用約數、不寫 AI 協作、資料夾案待使用者完善
+- [專職工作要開看得到的 session](visible-session-for-forks.md) — 使用者說 fork 是指左側欄的獨立 session，不是背景子代理
+- [《紅土之上》生圖人種](hongtu-image-ethnicity.md) — 指名角色照名字，群眾白:黑:黃 = 2:1:2
+- [《紅土之上》生圖風格與合理性](hongtu-image-style.md) — 乾淨不做舊（後製再加）；月球火星戶外要穿加壓裝
