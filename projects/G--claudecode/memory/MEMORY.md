@@ -95,3 +95,8 @@
 - [161 ComfyUI 睡眠後卡死](comfy-161-hang-after-sleep.md) — 喚醒後第一張 CUDA error、pending 不動,要重啟
 - [ComfyUICard 實際部署位置與 VibeVoice 實測](workflowui-deployed-path-and-vibevoice.md) — 服務跑 C:\Services\WorkflowUI;複製部署檔換埠即可免正式站登入做端對端測試;12/24 兩模型通過
 - [Antigravity 資料在 D 槽](antigravity-data-on-d.md) — 實體在 D:\.antigravity,C 槽 .gemini/.agents/Roaming 是 Junction;拒絕存取多半是遺留 sidecar 佔住
+- [Chrome 下載 Gemini 的資料夾](chrome-gemini-download-folder.md) — 落在 G:\claudecode\紅土之上,不是「下載」
+- [台北地標另案出圖(待提醒)](taipei-poster-landmark-art-todo.md) — 2026-12-25 使用者要我稍晚提醒;未開工
+- [G: 內建 Python 載入很慢](g-embedded-python-slow-import.md) — import numpy+cv2 約 3 分鐘,步驟併在同一程序跑
+- [Chrome 下載資料夾](chrome-download-folder.md) — Chrome 下載落在 G:\claudecode\紅土之上,不是 Downloads
+- [Sketchfab 批次下載做法](sketchfab-chrome-download.md) — 一個分頁只下得了一次;原檔列會下成 zip

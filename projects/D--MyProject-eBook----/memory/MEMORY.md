@@ -5,3 +5,5 @@
 - [參考圖提示詞規則](comic-reference-prompts.md) — 參考取自 assets/real;透明 PNG;文字物件要明寫禁止;考據用語要具體
 - [參考幀完成狀態與搬檔流程](comic-reference-workflow.md) — 134 張已完成,位置與辨識搬檔做法
 - [每話頁數與一格一張批次](comic-episode-batching.md) — 頁數為原規劃;Gemini 每批 10 格,一目錄一批
+- [王玄策提示詞依據](wangxuance-prompt-authorities.md) — 服裝看分鏡各話;斷節帶毛的是失落那半;參考圖用 assets/comic
+- [Gemini/Chrome 下載位置](gemini-chrome-download-folder.md) — 下載到 G:\claudecode\紅土之上,與別的工作共用
