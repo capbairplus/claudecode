@@ -99,4 +99,5 @@
 - [台北地標另案出圖](taipei-poster-landmark-art-todo.md) — 12/27 首推 12 個浮世繪已出(mapproducts\landmark_art);其餘 58 個未做
 - [G: 內建 Python 載入很慢](g-embedded-python-slow-import.md) — import numpy+cv2 約 3 分鐘,步驟併在同一程序跑
 - [Chrome 下載資料夾](chrome-download-folder.md) — Chrome 下載落在 G:\claudecode\紅土之上,不是 Downloads
-- [Sketchfab 批次下載做法](sketchfab-chrome-download.md) — 一個分頁只下得了一次;原檔列會下成 zip
+- [Sketchfab 批次下載做法](sketchfab-chrome-download.md) — 一個分頁只下得了一次;多檔下載要使用者允許後開新分頁;下載完要驗檔
+- [3D 模型要在真檢視器裡驗](verify-3d-in-real-viewer.md) — 逐面放大、對照實拍;自寫簡易渲染器會漏掉大缺陷
