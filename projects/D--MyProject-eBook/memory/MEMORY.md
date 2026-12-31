@@ -6,3 +6,4 @@
 - [專職工作要開看得到的 session](visible-session-for-forks.md) — 使用者說 fork 是指左側欄的獨立 session，不是背景子代理
 - [《紅土之上》生圖人種](hongtu-image-ethnicity.md) — 指名角色照名字，群眾白:黑:黃 = 2:1:2
 - [《紅土之上》生圖風格與合理性](hongtu-image-style.md) — 乾淨不做舊（後製再加）；月球火星戶外要穿加壓裝
+- [Gemini 下載每次載入一張](gemini-download-per-load.md) — 每張圖重新導向再下載，並用落地檔案確認
